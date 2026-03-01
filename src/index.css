@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 6rem;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  @apply bg-slate-50 text-slate-800;
+}
+
+.section-title {
+  @apply text-3xl font-bold text-primary md:text-4xl;
+}
+
+.section-subtitle {
+  @apply mt-3 text-slate-600 max-w-2xl;
+}
+
+.card {
+  @apply rounded-2xl bg-white p-6 shadow-soft transition-transform duration-300 hover:-translate-y-1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
